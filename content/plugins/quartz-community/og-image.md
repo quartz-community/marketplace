@@ -3,14 +3,14 @@ title: "OG Image"
 description: "Generates Open Graph social preview images for each page using Satori and Sharp."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
-version: "1.1.4"
+version: "1.2.0"
 category: "emitter"
 tags:
   - "status/official"
   - "plugin/emitter"
 stars: 0
 official: true
-modified: "2026-11-27T19:47:43Z"
+modified: "2026-11-28T12:09:27Z"
 repo: "https://github.com/quartz-community/og-image"
 source: "github:quartz-community/og-image"
 installCommand: "npx quartz plugin add github:quartz-community/og-image"
@@ -36,10 +36,10 @@ Generates Open Graph social preview images for each page using Satori and Sharp.
 | | |
 |---|---|
 | **Author** | quartz-community |
-| **Version** | 1.1.4 |
+| **Version** | 1.2.0 |
 | **Category** | emitter |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 0 |
-| **Last Updated** | 2026-11-27 |
+| **Last Updated** | 2026-11-28 |
 | **Source** | [GitHub](https://github.com/quartz-community/og-image) |

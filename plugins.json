@@ -1,7 +1,7 @@
 {
   "$schema": "https://quartz-community.github.io/marketplace/static/plugins.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T07:04:07.066Z",
+  "generatedAt": "2026-11-28T19:45:18.849Z",
   "plugins": [
     {
       "name": "cloudflare-media",
@@ -3647,7 +3647,7 @@
       "name": "og-image",
       "displayName": "OG Image",
       "description": "OG image emitter plugin for Quartz. Generates social preview images using satori and sharp.",
-      "version": "1.1.4",
+      "version": "1.2.0",
       "author": "quartz-community",
       "homepage": "https://quartz.jzhao.xyz",
       "keywords": [],
@@ -3674,7 +3674,7 @@
       "stars": 0,
       "license": "MIT",
       "official": true,
-      "lastUpdated": "2026-11-27T19:47:43Z",
+      "lastUpdated": "2026-11-28T12:09:27Z",
       "installCommand": "npm install @quartz-community/og-image",
       "configureCommand": "npx quartz plugin add @quartz-community/og-image",
       "deprecated": null,
