@@ -3,14 +3,14 @@ title: "Alias Redirects"
 description: "Generates HTML redirect pages for frontmatter aliases and case-preserving URLs, so old URLs redirect to the canonical page."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
-version: "1.0.4"
+version: "1.0.5"
 category: "emitter"
 tags:
   - "status/official"
   - "plugin/emitter"
 stars: 0
 official: true
-modified: "2026-11-21T15:55:27Z"
+modified: "2026-11-30T21:10:20Z"
 repo: "https://github.com/quartz-community/alias-redirects"
 source: "github:quartz-community/alias-redirects"
 installCommand: "npx quartz plugin add github:quartz-community/alias-redirects"
@@ -36,10 +36,10 @@ Generates HTML redirect pages for frontmatter aliases and case-preserving URLs, 
 | | |
 |---|---|
 | **Author** | quartz-community |
-| **Version** | 1.0.4 |
+| **Version** | 1.0.5 |
 | **Category** | emitter |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 0 |
-| **Last Updated** | 2026-11-21 |
+| **Last Updated** | 2026-11-30 |
 | **Source** | [GitHub](https://github.com/quartz-community/alias-redirects) |

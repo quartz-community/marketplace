@@ -8,7 +8,7 @@ category: "component"
 tags:
   - "status/official"
   - "plugin/component"
-stars: 1
+stars: 2
 official: true
 modified: "2026-11-27T22:36:32Z"
 repo: "https://github.com/quartz-community/search"
@@ -40,6 +40,6 @@ The Search component for Quartz - full-text search with FlexSearch integration.
 | **Category** | component |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
-| **Stars** | ⭐ 1 |
+| **Stars** | ⭐ 2 |
 | **Last Updated** | 2026-11-27 |
 | **Source** | [GitHub](https://github.com/quartz-community/search) |

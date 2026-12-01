@@ -10,7 +10,7 @@ tags:
   - "plugin/transformer"
   - "plugin/pageType"
   - "plugin/component"
-stars: 6
+stars: 7
 official: true
 modified: "2026-11-27T19:46:44Z"
 repo: "https://github.com/quartz-community/bases-page"
@@ -42,6 +42,6 @@ A page type and component plugin for Quartz v5 that renders Obsidian Bases (.bas
 | **Category** | transformer |
 | **License** | MIT |
 | **Quartz Version** | >=5.1.0 |
-| **Stars** | ⭐ 6 |
+| **Stars** | ⭐ 7 |
 | **Last Updated** | 2026-11-27 |
 | **Source** | [GitHub](https://github.com/quartz-community/bases-page) |
