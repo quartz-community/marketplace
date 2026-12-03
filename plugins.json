@@ -1,7 +1,7 @@
 {
   "$schema": "https://quartz-community.github.io/marketplace/static/plugins.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T01:45:22.636Z",
+  "generatedAt": "2026-12-03T06:41:19.909Z",
   "plugins": [
     {
       "name": "cloudflare-media",
@@ -1455,6 +1455,45 @@
       "capabilities": null,
       "npmName": null,
       "issues": "https://github.com/jerlendds/quartz-md-graphs/issues"
+    },
+    {
+      "name": "sortable-tables",
+      "displayName": "Sortable Tables",
+      "description": "Quartz 5 plugin: click a Markdown table column header to sort its rows.",
+      "version": "0.1.0",
+      "author": "mjspeck",
+      "homepage": "https://github.com/mjspeck/quartz-sortable-tables",
+      "keywords": [],
+      "category": "component",
+      "quartzVersion": ">=5.0.0",
+      "dependencies": [],
+      "defaultOrder": null,
+      "defaultEnabled": true,
+      "defaultOptions": {},
+      "configSchema": null,
+      "components": {
+        "SortableTables": {
+          "displayName": "Sortable Tables",
+          "defaultPosition": "afterBody",
+          "defaultPriority": 90
+        }
+      },
+      "frames": null,
+      "requiresInstall": false,
+      "source": "github:mjspeck/quartz-sortable-tables",
+      "repo": "https://github.com/mjspeck/quartz-sortable-tables",
+      "stars": 0,
+      "license": "MIT",
+      "official": false,
+      "lastUpdated": "2026-12-02T06:56:08Z",
+      "installCommand": "npm install github:mjspeck/quartz-sortable-tables",
+      "configureCommand": "npx quartz plugin add github:mjspeck/quartz-sortable-tables",
+      "deprecated": null,
+      "builtin": null,
+      "optionSchema": null,
+      "capabilities": null,
+      "npmName": null,
+      "issues": "https://github.com/mjspeck/quartz-sortable-tables/issues"
     },
     {
       "name": "alias-redirects",
