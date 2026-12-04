@@ -1,7 +1,7 @@
 {
   "$schema": "https://quartz-community.github.io/marketplace/static/plugins.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T07:38:44.843Z",
+  "generatedAt": "2026-12-04T20:51:09.733Z",
   "plugins": [
     {
       "name": "cloudflare-media",
@@ -4550,7 +4550,7 @@
       "stars": 1,
       "license": "MIT",
       "official": true,
-      "lastUpdated": "2026-11-27T12:25:01Z",
+      "lastUpdated": "2026-12-04T20:01:54Z",
       "installCommand": "npm install @quartz-themes/core",
       "configureCommand": "npx quartz plugin add @quartz-themes/core",
       "deprecated": null,
