@@ -10,7 +10,7 @@ tags:
   - "plugin/emitter"
 stars: 0
 official: true
-modified: "2026-11-30T21:10:20Z"
+modified: "2026-12-05T01:52:41Z"
 repo: "https://github.com/quartz-community/alias-redirects"
 source: "github:quartz-community/alias-redirects"
 installCommand: "npx quartz plugin add github:quartz-community/alias-redirects"
@@ -41,5 +41,5 @@ Generates HTML redirect pages for frontmatter aliases and case-preserving URLs, 
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 0 |
-| **Last Updated** | 2026-11-30 |
+| **Last Updated** | 2026-12-05 |
 | **Source** | [GitHub](https://github.com/quartz-community/alias-redirects) |
