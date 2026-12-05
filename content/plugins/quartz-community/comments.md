@@ -3,14 +3,14 @@ title: "Comments"
 description: "Adds a comment section to pages using Giscus (GitHub Discussions-based). Giscus is currently the only provider."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
-version: "1.0.3"
+version: "1.1.0"
 category: "component"
 tags:
   - "status/official"
   - "plugin/component"
 stars: 2
 official: true
-modified: "2026-11-27T19:46:55Z"
+modified: "2026-12-05T19:07:02Z"
 repo: "https://github.com/quartz-community/comments"
 source: "github:quartz-community/comments"
 installCommand: "npx quartz plugin add github:quartz-community/comments"
@@ -36,10 +36,10 @@ Adds a comment section to pages using Giscus (GitHub Discussions-based). Giscus 
 | | |
 |---|---|
 | **Author** | quartz-community |
-| **Version** | 1.0.3 |
+| **Version** | 1.1.0 |
 | **Category** | component |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 2 |
-| **Last Updated** | 2026-11-27 |
+| **Last Updated** | 2026-12-05 |
 | **Source** | [GitHub](https://github.com/quartz-community/comments) |

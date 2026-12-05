@@ -3,7 +3,7 @@ title: "Note Properties"
 description: "Renders frontmatter properties as a visible properties view on the page, similar to Obsidian's properties panel."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
-version: "1.2.4"
+version: "1.3.0"
 category: "transformer"
 tags:
   - "status/official"
@@ -11,7 +11,7 @@ tags:
   - "plugin/component"
 stars: 0
 official: true
-modified: "2026-11-27T19:47:45Z"
+modified: "2026-12-05T14:33:01Z"
 repo: "https://github.com/quartz-community/note-properties"
 source: "github:quartz-community/note-properties"
 installCommand: "npx quartz plugin add github:quartz-community/note-properties"
@@ -37,10 +37,10 @@ Renders frontmatter properties as a visible properties view on the page, similar
 | | |
 |---|---|
 | **Author** | quartz-community |
-| **Version** | 1.2.4 |
+| **Version** | 1.3.0 |
 | **Category** | transformer |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 0 |
-| **Last Updated** | 2026-11-27 |
+| **Last Updated** | 2026-12-05 |
 | **Source** | [GitHub](https://github.com/quartz-community/note-properties) |
