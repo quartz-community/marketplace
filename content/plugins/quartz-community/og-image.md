@@ -8,7 +8,7 @@ category: "emitter"
 tags:
   - "status/official"
   - "plugin/emitter"
-stars: 0
+stars: 1
 official: true
 modified: "2026-12-05T13:16:54Z"
 repo: "https://github.com/quartz-community/og-image"
@@ -40,6 +40,6 @@ Generates Open Graph social preview images for each page using Satori and Sharp.
 | **Category** | emitter |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
-| **Stars** | ⭐ 0 |
+| **Stars** | ⭐ 1 |
 | **Last Updated** | 2026-12-05 |
 | **Source** | [GitHub](https://github.com/quartz-community/og-image) |
