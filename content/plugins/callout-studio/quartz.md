@@ -11,7 +11,7 @@ tags:
   - "plugin/filter"
 stars: 0
 official: false
-modified: "2026-11-19T11:37:12Z"
+modified: "2026-12-07T08:41:12Z"
 repo: "https://github.com/Callout-Studio/quartz"
 source: "github:Callout-Studio/quartz"
 installCommand: "npx quartz plugin add github:Callout-Studio/quartz"
@@ -42,5 +42,5 @@ A Quartz plugin that draws the heading callouts and inline callouts of the Callo
 | **License** | 0BSD |
 | **Quartz Version** | unspecified |
 | **Stars** | ⭐ 0 |
-| **Last Updated** | 2026-11-19 |
+| **Last Updated** | 2026-12-07 |
 | **Source** | [GitHub](https://github.com/Callout-Studio/quartz) |
