@@ -1,7 +1,7 @@
 {
   "$schema": "https://quartz-community.github.io/marketplace/static/plugins.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T01:56:20.795Z",
+  "generatedAt": "2026-12-08T17:57:11.680Z",
   "plugins": [
     {
       "name": "cloudflare-media",
@@ -1160,7 +1160,7 @@
       "requiresInstall": true,
       "source": "github:grafanaKibana/quartz-tabsdown",
       "repo": "https://github.com/grafanaKibana/quartz-tabsdown",
-      "stars": 2,
+      "stars": 3,
       "license": "MIT",
       "official": false,
       "lastUpdated": "2026-12-06T23:35:21Z",
