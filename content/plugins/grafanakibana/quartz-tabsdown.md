@@ -10,7 +10,7 @@ tags:
   - "plugin/transformer"
 stars: 3
 official: false
-modified: "2026-12-06T23:35:21Z"
+modified: "2026-12-10T22:57:20Z"
 repo: "https://github.com/grafanaKibana/quartz-tabsdown"
 source: "github:grafanaKibana/quartz-tabsdown"
 installCommand: "npx quartz plugin add github:grafanaKibana/quartz-tabsdown"
@@ -41,5 +41,5 @@ Use Quartz 5 or later with Node 22+ and npm 10.9.2+. Run the installer from your
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 3 |
-| **Last Updated** | 2026-12-06 |
+| **Last Updated** | 2026-12-10 |
 | **Source** | [GitHub](https://github.com/grafanaKibana/quartz-tabsdown) |
