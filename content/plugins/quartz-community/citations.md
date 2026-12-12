@@ -8,7 +8,7 @@ category: "transformer"
 tags:
   - "status/official"
   - "plugin/transformer"
-stars: 0
+stars: 1
 official: true
 modified: "2026-11-27T19:36:57Z"
 repo: "https://github.com/quartz-community/citations"
@@ -40,6 +40,6 @@ Adds academic citation support using a BibTeX bibliography file and configurable
 | **Category** | transformer |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
-| **Stars** | ⭐ 0 |
+| **Stars** | ⭐ 1 |
 | **Last Updated** | 2026-11-27 |
 | **Source** | [GitHub](https://github.com/quartz-community/citations) |
