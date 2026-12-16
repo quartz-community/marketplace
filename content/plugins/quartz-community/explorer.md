@@ -3,14 +3,14 @@ title: "Explorer"
 description: "The Explorer component for Quartz - navigate your digital garden with an interactive file tree."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
-version: "1.2.6"
+version: "1.2.7"
 category: "component"
 tags:
   - "status/official"
   - "plugin/component"
 stars: 2
 official: true
-modified: "2026-12-05T14:50:23Z"
+modified: "2026-12-15T15:15:05Z"
 repo: "https://github.com/quartz-community/explorer"
 source: "github:quartz-community/explorer"
 installCommand: "npx quartz plugin add github:quartz-community/explorer"
@@ -36,10 +36,10 @@ The Explorer component for Quartz - navigate your digital garden with an interac
 | | |
 |---|---|
 | **Author** | quartz-community |
-| **Version** | 1.2.6 |
+| **Version** | 1.2.7 |
 | **Category** | component |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 2 |
-| **Last Updated** | 2026-12-05 |
+| **Last Updated** | 2026-12-15 |
 | **Source** | [GitHub](https://github.com/quartz-community/explorer) |

@@ -3,7 +3,7 @@ title: "Folder Page"
 description: "Renders folder index pages showing a listing of all pages within that folder. Automatically generates virtual index pages for folders that don't have one."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
-version: "1.1.6"
+version: "1.1.7"
 category: "pageType"
 tags:
   - "status/official"
@@ -11,7 +11,7 @@ tags:
   - "plugin/component"
 stars: 1
 official: true
-modified: "2026-12-05T15:51:05Z"
+modified: "2026-12-15T15:15:33Z"
 repo: "https://github.com/quartz-community/folder-page"
 source: "github:quartz-community/folder-page"
 installCommand: "npx quartz plugin add github:quartz-community/folder-page"
@@ -37,10 +37,10 @@ Renders folder index pages showing a listing of all pages within that folder. Au
 | | |
 |---|---|
 | **Author** | quartz-community |
-| **Version** | 1.1.6 |
+| **Version** | 1.1.7 |
 | **Category** | pageType |
 | **License** | MIT |
 | **Quartz Version** | >=5.1.0 |
 | **Stars** | ⭐ 1 |
-| **Last Updated** | 2026-12-05 |
+| **Last Updated** | 2026-12-15 |
 | **Source** | [GitHub](https://github.com/quartz-community/folder-page) |

@@ -3,14 +3,14 @@ title: "LaTeX"
 description: "Renders LaTeX math equations using KaTeX, MathJax, or Typst rendering engines."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
-version: "1.1.3"
+version: "1.1.4"
 category: "transformer"
 tags:
   - "status/official"
   - "plugin/transformer"
 stars: 1
 official: true
-modified: "2026-11-27T14:49:02Z"
+modified: "2026-12-15T15:14:50Z"
 repo: "https://github.com/quartz-community/latex"
 source: "github:quartz-community/latex"
 installCommand: "npx quartz plugin add github:quartz-community/latex"
@@ -36,10 +36,10 @@ Renders LaTeX math equations using KaTeX, MathJax, or Typst rendering engines.
 | | |
 |---|---|
 | **Author** | quartz-community |
-| **Version** | 1.1.3 |
+| **Version** | 1.1.4 |
 | **Category** | transformer |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 1 |
-| **Last Updated** | 2026-11-27 |
+| **Last Updated** | 2026-12-15 |
 | **Source** | [GitHub](https://github.com/quartz-community/latex) |

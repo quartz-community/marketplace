@@ -3,14 +3,14 @@ title: "Breadcrumbs"
 description: "Displays breadcrumb navigation showing the page's position in the folder hierarchy."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
-version: "1.0.6"
+version: "1.0.7"
 category: "component"
 tags:
   - "status/official"
   - "plugin/component"
 stars: 0
 official: true
-modified: "2026-11-27T19:46:39Z"
+modified: "2026-12-15T15:15:45Z"
 repo: "https://github.com/quartz-community/breadcrumbs"
 source: "github:quartz-community/breadcrumbs"
 installCommand: "npx quartz plugin add github:quartz-community/breadcrumbs"
@@ -36,10 +36,10 @@ Displays breadcrumb navigation showing the page's position in the folder hierarc
 | | |
 |---|---|
 | **Author** | quartz-community |
-| **Version** | 1.0.6 |
+| **Version** | 1.0.7 |
 | **Category** | component |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 0 |
-| **Last Updated** | 2026-11-27 |
+| **Last Updated** | 2026-12-15 |
 | **Source** | [GitHub](https://github.com/quartz-community/breadcrumbs) |

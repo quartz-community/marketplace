@@ -3,7 +3,7 @@ title: "Crawl Links"
 description: "Processes and resolves internal and external links, tracks outgoing links, and optionally adds external link icons."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
-version: "1.1.1"
+version: "1.1.2"
 category: "transformer"
 tags:
   - "status/official"
@@ -11,7 +11,7 @@ tags:
   - "status/built-in"
 stars: 1
 official: true
-modified: "2026-11-27T00:39:33Z"
+modified: "2026-12-15T15:14:33Z"
 repo: "https://github.com/quartz-community/crawl-links"
 source: "github:quartz-community/crawl-links"
 installCommand: "npx quartz plugin add github:quartz-community/crawl-links"
@@ -35,10 +35,10 @@ Processes and resolves internal and external links, tracks outgoing links, and o
 | | |
 |---|---|
 | **Author** | quartz-community |
-| **Version** | 1.1.1 |
+| **Version** | 1.1.2 |
 | **Category** | transformer |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 1 |
-| **Last Updated** | 2026-11-27 |
+| **Last Updated** | 2026-12-15 |
 | **Source** | [GitHub](https://github.com/quartz-community/crawl-links) |
