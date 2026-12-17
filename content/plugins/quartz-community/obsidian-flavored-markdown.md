@@ -8,7 +8,7 @@ category: "transformer"
 tags:
   - "status/official"
   - "plugin/transformer"
-stars: 10
+stars: 11
 official: true
 modified: "2026-12-15T15:15:13Z"
 repo: "https://github.com/quartz-community/obsidian-flavored-markdown"
@@ -40,6 +40,6 @@ Transforms Obsidian-specific markdown syntax including wikilinks, callouts, high
 | **Category** | transformer |
 | **License** | MIT |
 | **Quartz Version** | >=5.1.0 |
-| **Stars** | ⭐ 10 |
+| **Stars** | ⭐ 11 |
 | **Last Updated** | 2026-12-15 |
 | **Source** | [GitHub](https://github.com/quartz-community/obsidian-flavored-markdown) |
