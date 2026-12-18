@@ -10,7 +10,7 @@ tags:
   - "plugin/filter"
 stars: 0
 official: true
-modified: "2026-11-09T23:01:15Z"
+modified: "2026-12-18T18:14:39Z"
 repo: "https://github.com/quartz-community/explicit-publish"
 source: "github:quartz-community/explicit-publish"
 installCommand: "npx quartz plugin add github:quartz-community/explicit-publish"
@@ -41,5 +41,5 @@ Only publishes pages that have publish: true in their frontmatter.
 | **License** | MIT |
 | **Quartz Version** | >=5.1.0 |
 | **Stars** | ⭐ 0 |
-| **Last Updated** | 2026-11-09 |
+| **Last Updated** | 2026-12-18 |
 | **Source** | [GitHub](https://github.com/quartz-community/explicit-publish) |

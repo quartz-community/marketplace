@@ -10,7 +10,7 @@ tags:
   - "plugin/component"
 stars: 0
 official: true
-modified: "2026-11-09T22:05:21Z"
+modified: "2026-12-18T18:16:27Z"
 repo: "https://github.com/quartz-community/tag-list"
 source: "github:quartz-community/tag-list"
 installCommand: "npx quartz plugin add github:quartz-community/tag-list"
@@ -41,5 +41,5 @@ Displays the list of tags associated with the current page. Each tag links to it
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 0 |
-| **Last Updated** | 2026-11-09 |
+| **Last Updated** | 2026-12-18 |
 | **Source** | [GitHub](https://github.com/quartz-community/tag-list) |

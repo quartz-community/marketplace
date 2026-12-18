@@ -11,7 +11,7 @@ tags:
   - "plugin/component"
 stars: 0
 official: true
-modified: "2026-11-27T19:37:15Z"
+modified: "2026-12-18T18:14:43Z"
 repo: "https://github.com/quartz-community/content-page"
 source: "github:quartz-community/content-page"
 installCommand: "npx quartz plugin add github:quartz-community/content-page"
@@ -42,5 +42,5 @@ The default page type for regular content pages. It matches every page that no m
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 0 |
-| **Last Updated** | 2026-11-27 |
+| **Last Updated** | 2026-12-18 |
 | **Source** | [GitHub](https://github.com/quartz-community/content-page) |

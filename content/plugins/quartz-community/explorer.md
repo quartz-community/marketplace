@@ -10,7 +10,7 @@ tags:
   - "plugin/component"
 stars: 2
 official: true
-modified: "2026-12-15T15:15:05Z"
+modified: "2026-12-18T18:15:26Z"
 repo: "https://github.com/quartz-community/explorer"
 source: "github:quartz-community/explorer"
 installCommand: "npx quartz plugin add github:quartz-community/explorer"
@@ -41,5 +41,5 @@ The Explorer component for Quartz - navigate your digital garden with an interac
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 2 |
-| **Last Updated** | 2026-12-15 |
+| **Last Updated** | 2026-12-18 |
 | **Source** | [GitHub](https://github.com/quartz-community/explorer) |

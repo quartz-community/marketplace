@@ -10,7 +10,7 @@ tags:
   - "plugin/emitter"
 stars: 1
 official: true
-modified: "2026-12-15T19:09:41Z"
+modified: "2026-12-18T20:04:45Z"
 repo: "https://github.com/quartz-community/og-image"
 source: "github:quartz-community/og-image"
 installCommand: "npx quartz plugin add github:quartz-community/og-image"
@@ -41,5 +41,5 @@ Generates Open Graph social preview images for each page using Satori and Sharp.
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 1 |
-| **Last Updated** | 2026-12-15 |
+| **Last Updated** | 2026-12-18 |
 | **Source** | [GitHub](https://github.com/quartz-community/og-image) |

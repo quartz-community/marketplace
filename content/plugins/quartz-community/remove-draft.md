@@ -11,7 +11,7 @@ tags:
   - "status/built-in"
 stars: 0
 official: true
-modified: "2026-11-27T19:38:10Z"
+modified: "2026-12-18T18:14:35Z"
 repo: "https://github.com/quartz-community/remove-draft"
 source: "github:quartz-community/remove-draft"
 installCommand: "npx quartz plugin add github:quartz-community/remove-draft"
@@ -40,5 +40,5 @@ Filters out pages with draft: true in their frontmatter.
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 0 |
-| **Last Updated** | 2026-11-27 |
+| **Last Updated** | 2026-12-18 |
 | **Source** | [GitHub](https://github.com/quartz-community/remove-draft) |

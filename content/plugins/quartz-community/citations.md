@@ -10,7 +10,7 @@ tags:
   - "plugin/transformer"
 stars: 1
 official: true
-modified: "2026-11-27T19:36:57Z"
+modified: "2026-12-18T18:14:13Z"
 repo: "https://github.com/quartz-community/citations"
 source: "github:quartz-community/citations"
 installCommand: "npx quartz plugin add github:quartz-community/citations"
@@ -41,5 +41,5 @@ Adds academic citation support using a BibTeX bibliography file and configurable
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 1 |
-| **Last Updated** | 2026-11-27 |
+| **Last Updated** | 2026-12-18 |
 | **Source** | [GitHub](https://github.com/quartz-community/citations) |

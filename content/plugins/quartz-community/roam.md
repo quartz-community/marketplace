@@ -10,7 +10,7 @@ tags:
   - "plugin/transformer"
 stars: 0
 official: true
-modified: "2026-11-09T22:09:46Z"
+modified: "2026-12-18T18:16:49Z"
 repo: "https://github.com/quartz-community/roam"
 source: "github:quartz-community/roam"
 installCommand: "npx quartz plugin add github:quartz-community/roam"
@@ -41,5 +41,5 @@ Transforms Roam Research markdown syntax including {{or:}} selectors, TODO/DONE 
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 0 |
-| **Last Updated** | 2026-11-09 |
+| **Last Updated** | 2026-12-18 |
 | **Source** | [GitHub](https://github.com/quartz-community/roam) |

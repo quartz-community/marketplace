@@ -10,7 +10,7 @@ tags:
   - "plugin/component"
 stars: 1
 official: true
-modified: "2026-11-27T22:36:05Z"
+modified: "2026-12-18T18:16:14Z"
 repo: "https://github.com/quartz-community/stacked-pages"
 source: "github:quartz-community/stacked-pages"
 installCommand: "npx quartz plugin add github:quartz-community/stacked-pages"
@@ -41,5 +41,5 @@ Binder-style stacked pages for Quartz: every page you open is added as a tab, an
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 1 |
-| **Last Updated** | 2026-11-27 |
+| **Last Updated** | 2026-12-18 |
 | **Source** | [GitHub](https://github.com/quartz-community/stacked-pages) |
