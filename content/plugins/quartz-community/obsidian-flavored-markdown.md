@@ -3,14 +3,14 @@ title: "Obsidian Flavored Markdown"
 description: "Transforms Obsidian-specific markdown syntax including wikilinks, callouts, highlights, Mermaid diagrams, tags, and media embeds."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
-version: "2.5.7"
+version: "2.5.8"
 category: "transformer"
 tags:
   - "status/official"
   - "plugin/transformer"
 stars: 11
 official: true
-modified: "2026-12-15T15:15:13Z"
+modified: "2026-12-18T02:26:11Z"
 repo: "https://github.com/quartz-community/obsidian-flavored-markdown"
 source: "github:quartz-community/obsidian-flavored-markdown"
 installCommand: "npx quartz plugin add github:quartz-community/obsidian-flavored-markdown"
@@ -36,10 +36,10 @@ Transforms Obsidian-specific markdown syntax including wikilinks, callouts, high
 | | |
 |---|---|
 | **Author** | quartz-community |
-| **Version** | 2.5.7 |
+| **Version** | 2.5.8 |
 | **Category** | transformer |
 | **License** | MIT |
 | **Quartz Version** | >=5.1.0 |
 | **Stars** | ⭐ 11 |
-| **Last Updated** | 2026-12-15 |
+| **Last Updated** | 2026-12-18 |
 | **Source** | [GitHub](https://github.com/quartz-community/obsidian-flavored-markdown) |
