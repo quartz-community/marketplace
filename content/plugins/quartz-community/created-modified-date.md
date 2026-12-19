@@ -3,14 +3,14 @@ title: "Created/Modified Date"
 description: "Extracts created, modified and published dates from frontmatter, git history, or filesystem metadata."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
-version: "1.0.5"
+version: "1.0.6"
 category: "transformer"
 tags:
   - "status/official"
   - "plugin/transformer"
 stars: 0
 official: true
-modified: "2026-12-18T23:08:35Z"
+modified: "2026-12-19T20:54:11Z"
 repo: "https://github.com/quartz-community/created-modified-date"
 source: "github:quartz-community/created-modified-date"
 installCommand: "npx quartz plugin add github:quartz-community/created-modified-date"
@@ -36,10 +36,10 @@ Extracts created, modified and published dates from frontmatter, git history, or
 | | |
 |---|---|
 | **Author** | quartz-community |
-| **Version** | 1.0.5 |
+| **Version** | 1.0.6 |
 | **Category** | transformer |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 0 |
-| **Last Updated** | 2026-12-18 |
+| **Last Updated** | 2026-12-19 |
 | **Source** | [GitHub](https://github.com/quartz-community/created-modified-date) |

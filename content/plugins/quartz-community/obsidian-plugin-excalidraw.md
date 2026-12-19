@@ -12,7 +12,7 @@ tags:
   - "plugin/component"
 stars: 6
 official: true
-modified: "2026-12-19T01:32:17Z"
+modified: "2026-12-19T17:21:30Z"
 repo: "https://github.com/quartz-community/obsidian-plugin-excalidraw"
 source: "github:quartz-community/obsidian-plugin-excalidraw"
 installCommand: "npx quartz plugin add github:quartz-community/obsidian-plugin-excalidraw"

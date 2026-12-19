@@ -12,7 +12,7 @@ tags:
   - "plugin/component"
 stars: 7
 official: true
-modified: "2026-12-19T02:01:55Z"
+modified: "2026-12-19T17:21:24Z"
 repo: "https://github.com/quartz-community/bases-page"
 source: "github:quartz-community/bases-page"
 installCommand: "npx quartz plugin add github:quartz-community/bases-page"

@@ -10,7 +10,7 @@ tags:
   - "plugin/transformer"
 stars: 11
 official: true
-modified: "2026-12-19T01:31:59Z"
+modified: "2026-12-19T17:21:09Z"
 repo: "https://github.com/quartz-community/obsidian-flavored-markdown"
 source: "github:quartz-community/obsidian-flavored-markdown"
 installCommand: "npx quartz plugin add github:quartz-community/obsidian-flavored-markdown"

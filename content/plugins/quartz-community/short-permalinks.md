@@ -12,7 +12,7 @@ tags:
   - "plugin/component"
 stars: 0
 official: true
-modified: "2026-12-19T01:33:23Z"
+modified: "2026-12-19T17:21:19Z"
 repo: "https://github.com/quartz-community/short-permalinks"
 source: "github:quartz-community/short-permalinks"
 installCommand: "npx quartz plugin add github:quartz-community/short-permalinks"
