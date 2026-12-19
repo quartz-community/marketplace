@@ -10,7 +10,7 @@ tags:
   - "plugin/component"
 stars: 0
 official: true
-modified: "2026-12-18T18:15:57Z"
+modified: "2026-12-18T23:08:16Z"
 repo: "https://github.com/quartz-community/content-meta"
 source: "github:quartz-community/content-meta"
 installCommand: "npx quartz plugin add github:quartz-community/content-meta"

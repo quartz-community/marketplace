@@ -11,7 +11,7 @@ tags:
   - "status/built-in"
 stars: 3
 official: true
-modified: "2026-12-18T18:15:00Z"
+modified: "2026-12-18T23:08:11Z"
 repo: "https://github.com/quartz-community/content-index"
 source: "github:quartz-community/content-index"
 installCommand: "npx quartz plugin add github:quartz-community/content-index"

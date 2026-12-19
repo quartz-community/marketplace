@@ -10,7 +10,7 @@ tags:
   - "plugin/transformer"
 stars: 1
 official: true
-modified: "2026-12-18T18:14:13Z"
+modified: "2026-12-18T23:07:23Z"
 repo: "https://github.com/quartz-community/citations"
 source: "github:quartz-community/citations"
 installCommand: "npx quartz plugin add github:quartz-community/citations"

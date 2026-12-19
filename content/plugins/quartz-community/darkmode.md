@@ -10,7 +10,7 @@ tags:
   - "plugin/component"
 stars: 0
 official: true
-modified: "2026-12-18T18:17:25Z"
+modified: "2026-12-18T23:08:41Z"
 repo: "https://github.com/quartz-community/darkmode"
 source: "github:quartz-community/darkmode"
 installCommand: "npx quartz plugin add github:quartz-community/darkmode"

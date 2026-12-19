@@ -10,7 +10,7 @@ tags:
   - "plugin/component"
 stars: 1
 official: true
-modified: "2026-12-18T18:16:10Z"
+modified: "2026-12-18T23:10:50Z"
 repo: "https://github.com/quartz-community/recent-notes"
 source: "github:quartz-community/recent-notes"
 installCommand: "npx quartz plugin add github:quartz-community/recent-notes"

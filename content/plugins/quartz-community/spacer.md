@@ -10,7 +10,7 @@ tags:
   - "plugin/component"
 stars: 0
 official: true
-modified: "2026-12-18T18:16:19Z"
+modified: "2026-12-18T23:11:30Z"
 repo: "https://github.com/quartz-community/spacer"
 source: "github:quartz-community/spacer"
 installCommand: "npx quartz plugin add github:quartz-community/spacer"

@@ -10,7 +10,7 @@ tags:
   - "plugin/component"
 stars: 0
 official: true
-modified: "2026-12-18T18:16:01Z"
+modified: "2026-12-18T23:10:44Z"
 repo: "https://github.com/quartz-community/reader-mode"
 source: "github:quartz-community/reader-mode"
 installCommand: "npx quartz plugin add github:quartz-community/reader-mode"

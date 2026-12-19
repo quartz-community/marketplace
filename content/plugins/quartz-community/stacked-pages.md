@@ -10,7 +10,7 @@ tags:
   - "plugin/component"
 stars: 1
 official: true
-modified: "2026-12-18T18:16:14Z"
+modified: "2026-12-18T23:11:35Z"
 repo: "https://github.com/quartz-community/stacked-pages"
 source: "github:quartz-community/stacked-pages"
 installCommand: "npx quartz plugin add github:quartz-community/stacked-pages"

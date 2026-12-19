@@ -11,7 +11,7 @@ tags:
   - "status/deprecated"
 stars: 0
 official: true
-modified: "2026-12-18T18:14:30Z"
+modified: "2026-12-18T23:09:46Z"
 repo: "https://github.com/quartz-community/hard-line-breaks"
 source: "github:quartz-community/hard-line-breaks"
 installCommand: "npx quartz plugin add github:quartz-community/hard-line-breaks"

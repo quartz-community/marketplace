@@ -11,7 +11,7 @@ tags:
   - "status/built-in"
 stars: 1
 official: true
-modified: "2026-12-18T18:14:26Z"
+modified: "2026-12-18T23:08:29Z"
 repo: "https://github.com/quartz-community/crawl-links"
 source: "github:quartz-community/crawl-links"
 installCommand: "npx quartz plugin add github:quartz-community/crawl-links"

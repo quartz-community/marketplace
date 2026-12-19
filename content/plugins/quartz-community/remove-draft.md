@@ -11,7 +11,7 @@ tags:
   - "status/built-in"
 stars: 0
 official: true
-modified: "2026-12-18T18:14:35Z"
+modified: "2026-12-18T23:11:07Z"
 repo: "https://github.com/quartz-community/remove-draft"
 source: "github:quartz-community/remove-draft"
 installCommand: "npx quartz plugin add github:quartz-community/remove-draft"

@@ -10,7 +10,7 @@ tags:
   - "plugin/component"
 stars: 0
 official: true
-modified: "2026-12-18T18:15:53Z"
+modified: "2026-12-18T23:06:52Z"
 repo: "https://github.com/quartz-community/article-title"
 source: "github:quartz-community/article-title"
 installCommand: "npx quartz plugin add github:quartz-community/article-title"

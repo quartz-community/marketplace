@@ -11,7 +11,7 @@ tags:
   - "plugin/component"
 stars: 1
 official: true
-modified: "2026-12-18T21:28:09Z"
+modified: "2026-12-18T23:11:59Z"
 repo: "https://github.com/quartz-community/tag-page"
 source: "github:quartz-community/tag-page"
 installCommand: "npx quartz plugin add github:quartz-community/tag-page"

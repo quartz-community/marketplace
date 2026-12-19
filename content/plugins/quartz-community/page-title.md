@@ -10,7 +10,7 @@ tags:
   - "plugin/component"
 stars: 0
 official: true
-modified: "2026-12-18T18:15:48Z"
+modified: "2026-12-18T23:10:39Z"
 repo: "https://github.com/quartz-community/page-title"
 source: "github:quartz-community/page-title"
 installCommand: "npx quartz plugin add github:quartz-community/page-title"

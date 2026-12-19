@@ -10,7 +10,7 @@ tags:
   - "plugin/filter"
 stars: 0
 official: true
-modified: "2026-12-18T18:14:39Z"
+modified: "2026-12-18T23:08:58Z"
 repo: "https://github.com/quartz-community/explicit-publish"
 source: "github:quartz-community/explicit-publish"
 installCommand: "npx quartz plugin add github:quartz-community/explicit-publish"

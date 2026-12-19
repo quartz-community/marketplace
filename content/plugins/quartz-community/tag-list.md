@@ -10,7 +10,7 @@ tags:
   - "plugin/component"
 stars: 0
 official: true
-modified: "2026-12-18T18:16:27Z"
+modified: "2026-12-18T23:11:53Z"
 repo: "https://github.com/quartz-community/tag-list"
 source: "github:quartz-community/tag-list"
 installCommand: "npx quartz plugin add github:quartz-community/tag-list"
