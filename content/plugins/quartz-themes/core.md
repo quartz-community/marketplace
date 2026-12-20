@@ -10,7 +10,7 @@ tags:
   - "plugin/transformer"
 stars: 1
 official: true
-modified: "2026-12-04T23:56:47Z"
+modified: "2026-12-20T00:30:45Z"
 repo: "https://github.com/quartz-themes/core"
 source: "github:quartz-themes/core"
 installCommand: "npx quartz plugin add github:quartz-themes/core"
@@ -41,5 +41,5 @@ A Quartz transformer plugin that styles your site with any Obsidian community th
 | **License** | MIT |
 | **Quartz Version** | >=5.2.0 |
 | **Stars** | ⭐ 1 |
-| **Last Updated** | 2026-12-04 |
+| **Last Updated** | 2026-12-20 |
 | **Source** | [GitHub](https://github.com/quartz-themes/core) |

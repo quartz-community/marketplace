@@ -1,7 +1,7 @@
 {
   "$schema": "https://quartz-community.github.io/marketplace/static/plugins.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T21:01:19.656Z",
+  "generatedAt": "2026-12-20T04:22:01.210Z",
   "plugins": [
     {
       "name": "cloudflare-media",
@@ -4326,7 +4326,7 @@
       "name": "syntax-highlighting",
       "displayName": "Syntax Highlighting",
       "description": "Syntax highlighting transformer plugin for Quartz: Obsidian's tokens and colours (Opal), or Shiki",
-      "version": "2.1.2",
+      "version": "2.1.4",
       "author": "quartz-community",
       "homepage": "https://github.com/quartz-community/syntax-highlighting",
       "keywords": [],
@@ -4354,7 +4354,7 @@
       "stars": 1,
       "license": "MIT",
       "official": true,
-      "lastUpdated": "2026-12-19T20:56:08Z",
+      "lastUpdated": "2026-12-19T23:14:00Z",
       "installCommand": "npm install @quartz-community/syntax-highlighting",
       "configureCommand": "npx quartz plugin add @quartz-community/syntax-highlighting",
       "deprecated": null,
@@ -4661,7 +4661,7 @@
       "stars": 1,
       "license": "MIT",
       "official": true,
-      "lastUpdated": "2026-12-04T23:56:47Z",
+      "lastUpdated": "2026-12-20T00:30:45Z",
       "installCommand": "npm install @quartz-themes/core",
       "configureCommand": "npx quartz plugin add @quartz-themes/core",
       "deprecated": null,
