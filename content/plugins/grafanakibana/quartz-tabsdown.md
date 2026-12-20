@@ -8,7 +8,7 @@ category: "transformer"
 tags:
   - "status/community"
   - "plugin/transformer"
-stars: 3
+stars: 4
 official: false
 modified: "2026-12-17T01:05:29Z"
 repo: "https://github.com/grafanaKibana/quartz-tabsdown"
@@ -40,6 +40,6 @@ Use Quartz 5 or later with Node 22+ and npm 10.9.2+. Run the installer from your
 | **Category** | transformer |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
-| **Stars** | ⭐ 3 |
+| **Stars** | ⭐ 4 |
 | **Last Updated** | 2026-12-17 |
 | **Source** | [GitHub](https://github.com/grafanaKibana/quartz-tabsdown) |
