@@ -10,7 +10,7 @@ tags:
   - "plugin/transformer"
 stars: 1
 official: true
-modified: "2026-12-19T23:14:00Z"
+modified: "2026-12-20T13:13:05Z"
 repo: "https://github.com/quartz-community/syntax-highlighting"
 source: "github:quartz-community/syntax-highlighting"
 installCommand: "npx quartz plugin add github:quartz-community/syntax-highlighting"
@@ -41,5 +41,5 @@ Adds syntax highlighting to code blocks, with an optional clipboard copy button.
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
 | **Stars** | ⭐ 1 |
-| **Last Updated** | 2026-12-19 |
+| **Last Updated** | 2026-12-20 |
 | **Source** | [GitHub](https://github.com/quartz-community/syntax-highlighting) |
