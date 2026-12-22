@@ -3,14 +3,14 @@ title: "Quartz Themes"
 description: "A Quartz transformer plugin that styles your site with any Obsidian community theme. You name the theme; at build time the plugin downloads it (the same file Obsidian installs) and converts its CSS for Quartz's markup. Quartz's dark mode toggle switches between the theme's light and dark variants, and Style Settings exports work as they do in Obsidian."
 author: "quartz-themes"
 pluginAuthor: "quartz-themes"
-version: "3.3.0"
+version: "3.4.0"
 category: "transformer"
 tags:
   - "status/official"
   - "plugin/transformer"
 stars: 1
 official: true
-modified: "2026-12-20T00:30:45Z"
+modified: "2026-12-22T12:34:19Z"
 repo: "https://github.com/quartz-themes/core"
 source: "github:quartz-themes/core"
 installCommand: "npx quartz plugin add github:quartz-themes/core"
@@ -36,10 +36,10 @@ A Quartz transformer plugin that styles your site with any Obsidian community th
 | | |
 |---|---|
 | **Author** | quartz-themes |
-| **Version** | 3.3.0 |
+| **Version** | 3.4.0 |
 | **Category** | transformer |
 | **License** | MIT |
 | **Quartz Version** | >=5.2.0 |
 | **Stars** | ⭐ 1 |
-| **Last Updated** | 2026-12-20 |
+| **Last Updated** | 2026-12-22 |
 | **Source** | [GitHub](https://github.com/quartz-themes/core) |
