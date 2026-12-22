@@ -1,7 +1,7 @@
 {
   "$schema": "https://quartz-community.github.io/marketplace/static/plugins.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T13:44:00.524Z",
+  "generatedAt": "2026-12-22T22:51:45.978Z",
   "plugins": [
     {
       "name": "cloudflare-media",
@@ -4353,7 +4353,7 @@
       "stars": 1,
       "license": "MIT",
       "official": true,
-      "lastUpdated": "2026-12-22T13:07:11Z",
+      "lastUpdated": "2026-12-22T14:55:30Z",
       "installCommand": "npm install @quartz-community/syntax-highlighting",
       "configureCommand": "npx quartz plugin add @quartz-community/syntax-highlighting",
       "deprecated": null,
