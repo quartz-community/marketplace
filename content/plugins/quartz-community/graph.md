@@ -8,7 +8,7 @@ category: "component"
 tags:
   - "status/official"
   - "plugin/component"
-stars: 11
+stars: 12
 official: true
 modified: "2026-12-18T23:09:40Z"
 repo: "https://github.com/quartz-community/graph"
@@ -40,6 +40,6 @@ The Graph View component for Quartz - visualize your digital garden as an intera
 | **Category** | component |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
-| **Stars** | ⭐ 11 |
+| **Stars** | ⭐ 12 |
 | **Last Updated** | 2026-12-18 |
 | **Source** | [GitHub](https://github.com/quartz-community/graph) |
