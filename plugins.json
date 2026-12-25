@@ -1,7 +1,7 @@
 {
   "$schema": "https://quartz-community.github.io/marketplace/static/plugins.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T22:37:37.912Z",
+  "generatedAt": "2026-12-25T05:17:18.425Z",
   "plugins": [
     {
       "name": "cloudflare-media",
