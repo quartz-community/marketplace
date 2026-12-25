@@ -1,6 +1,6 @@
 ---
 title: "Folder Page"
-description: "Renders folder index pages showing a listing of all pages within that folder. Automatically generates virtual index pages for folders that don't have one."
+description: "Folder page type plugin for Quartz."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
 version: "1.1.7"
@@ -26,9 +26,9 @@ aliases:
 > npx quartz plugin add github:quartz-community/folder-page
 > ```
 
-# @quartz-community/folder-page
 
-Renders folder index pages showing a listing of all pages within that folder. Automatically generates virtual index pages for folders that don't have one.
+
+Folder page type plugin for Quartz.
 
 [View full documentation on GitHub](https://github.com/quartz-community/folder-page)
 

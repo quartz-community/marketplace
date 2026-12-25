@@ -1,6 +1,6 @@
 ---
 title: "Ox-Hugo"
-description: "Transforms ox-hugo exported markdown to be compatible with Quartz, handling relref links, Hugo shortcodes, figure tags, and org-mode LaTeX."
+description: "Ox-Hugo flavoured markdown transformer plugin for Quartz"
 author: "quartz-community"
 pluginAuthor: "quartz-community"
 version: "1.0.4"
@@ -25,9 +25,9 @@ aliases:
 > npx quartz plugin add github:quartz-community/ox-hugo
 > ```
 
-# @quartz-community/ox-hugo
 
-Transforms ox-hugo exported markdown to be compatible with Quartz, handling relref links, Hugo shortcodes, figure tags, and org-mode LaTeX.
+
+Ox-Hugo flavoured markdown transformer plugin for Quartz
 
 [View full documentation on GitHub](https://github.com/quartz-community/ox-hugo)
 

@@ -1,6 +1,6 @@
 ---
 title: "Remark42"
-description: "Self-hosted, privacy-friendly comments for Quartz 5 sites, powered by Remark42. Adds a comment thread below each page, follows Quartz's light/dark theme and SPA navigation, can be turned off per page from frontmatter, and can key threads by a stable frontmatter id so renaming a page never orphans its comments."
+description: "Remark42 comments component for Quartz 5"
 author: "cidus"
 pluginAuthor: "cidus"
 version: "2.0.0"
@@ -25,9 +25,9 @@ aliases:
 > npx quartz plugin add github:cidus/remark42.quartz
 > ```
 
-# remark42.quartz
 
-Self-hosted, privacy-friendly comments for Quartz 5 sites, powered by Remark42. Adds a comment thread below each page, follows Quartz's light/dark theme and SPA navigation, can be turned off per page from frontmatter, and can key threads by a stable frontmatter id so renaming a page never orphans its comments.
+
+Remark42 comments component for Quartz 5
 
 [View full documentation on GitHub](https://github.com/cidus/remark42.quartz)
 
