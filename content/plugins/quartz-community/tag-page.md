@@ -1,6 +1,6 @@
 ---
 title: "Tag Page"
-description: "Tag page type plugin for Quartz."
+description: "Renders tag pages showing all content tagged with a specific tag. Automatically generates virtual pages for all tags found across content."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
 version: "1.1.1"
@@ -26,9 +26,9 @@ aliases:
 > npx quartz plugin add github:quartz-community/tag-page
 > ```
 
+# @quartz-community/tag-page
 
-
-Tag page type plugin for Quartz.
+Renders tag pages showing all content tagged with a specific tag. Automatically generates virtual pages for all tags found across content.
 
 [View full documentation on GitHub](https://github.com/quartz-community/tag-page)
 

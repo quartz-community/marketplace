@@ -1,6 +1,6 @@
 ---
 title: "Canvas Page"
-description: "JSON Canvas (Obsidian .canvas) page type plugin for Quartz v5. Renders interactive canvas visualizations with nodes and edges."
+description: "A page type plugin that renders JSON Canvas (.canvas) files as interactive, pannable and zoomable canvas pages. Supports the full JSON Canvas 1.0 spec, including text nodes with Markdown rendering, file nodes that link to other pages, link nodes for external URLs, group nodes for visual organization, and edges between nodes rendered as SVG paths with optional labels, arrow markers, and colors."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
 version: "1.2.4"
@@ -26,9 +26,9 @@ aliases:
 > npx quartz plugin add github:quartz-community/canvas-page
 > ```
 
+# @quartz-community/canvas-page
 
-
-JSON Canvas (Obsidian .canvas) page type plugin for Quartz v5. Renders interactive canvas visualizations with nodes and edges.
+A page type plugin that renders JSON Canvas (.canvas) files as interactive, pannable and zoomable canvas pages. Supports the full JSON Canvas 1.0 spec, including text nodes with Markdown rendering, file nodes that link to other pages, link nodes for external URLs, group nodes for visual organization, and edges between nodes rendered as SVG paths with optional labels, arrow markers, and colors.
 
 [View full documentation on GitHub](https://github.com/quartz-community/canvas-page)
 

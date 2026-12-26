@@ -1,6 +1,6 @@
 ---
 title: "Obsidian Flavored Markdown"
-description: "Obsidian Flavored Markdown transformer plugin for Quartz"
+description: "Transforms Obsidian-specific markdown syntax including wikilinks, callouts, highlights, Mermaid diagrams, tags, and media embeds."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
 version: "2.6.3"
@@ -25,9 +25,9 @@ aliases:
 > npx quartz plugin add github:quartz-community/obsidian-flavored-markdown
 > ```
 
+# @quartz-community/obsidian-flavored-markdown
 
-
-Obsidian Flavored Markdown transformer plugin for Quartz
+Transforms Obsidian-specific markdown syntax including wikilinks, callouts, highlights, Mermaid diagrams, tags, and media embeds.
 
 [View full documentation on GitHub](https://github.com/quartz-community/obsidian-flavored-markdown)
 

@@ -1,6 +1,6 @@
 ---
 title: "Tabsdown"
-description: "Tabbed Markdown blocks using the Obsidian Tabsdown syntax."
+description: "Use Quartz 5 or later with Node 22+ and npm 10.9.2+. Run the installer from your Quartz site:"
 author: "grafanaKibana"
 pluginAuthor: "grafanaKibana"
 version: "0.7.4"
@@ -25,9 +25,9 @@ aliases:
 > npx quartz plugin add github:grafanaKibana/quartz-tabsdown
 > ```
 
+## Get started
 
-
-Tabbed Markdown blocks using the Obsidian Tabsdown syntax.
+Use Quartz 5 or later with Node 22+ and npm 10.9.2+. Run the installer from your Quartz site:
 
 [View full documentation on GitHub](https://github.com/grafanaKibana/quartz-tabsdown)
 

@@ -1,0 +1,46 @@
+---
+title: "Encrypted Pages"
+description: "Password-protected encrypted pages for Quartz v5."
+author: "quartz-community"
+pluginAuthor: "quartz-community"
+version: "1.3.2"
+category: "transformer"
+tags:
+  - "status/official"
+  - "plugin/transformer"
+  - "plugin/emitter"
+stars: 3
+official: true
+modified: "2026-12-19T01:33:40Z"
+repo: "https://github.com/quartz-community/encrypted-pages"
+source: "github:quartz-community/encrypted-pages"
+installCommand: "npx quartz plugin add github:quartz-community/encrypted-pages"
+license: "MIT"
+quartzVersion: ">=5.1.0"
+aliases:
+  - "/plugins/encrypted-pages"
+---
+
+> [!info] Install
+> ```bash
+> npx quartz plugin add github:quartz-community/encrypted-pages
+> ```
+
+# @quartz-community/encrypted-pages
+
+Password-protected encrypted pages for Quartz v5.
+
+[View full documentation on GitHub](https://github.com/quartz-community/encrypted-pages)
+
+## Details
+
+| | |
+|---|---|
+| **Author** | quartz-community |
+| **Version** | 1.3.2 |
+| **Category** | transformer |
+| **License** | MIT |
+| **Quartz Version** | >=5.1.0 |
+| **Stars** | ⭐ 3 |
+| **Last Updated** | 2026-12-19 |
+| **Source** | [GitHub](https://github.com/quartz-community/encrypted-pages) |
