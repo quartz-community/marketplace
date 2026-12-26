@@ -1,6 +1,6 @@
 ---
 title: "Spacer"
-description: "A component plugin that renders a flexible spacer element that pushes adjacent components apart within a layout group. It uses CSS flex: 2 1 auto to fill available space, making it useful for spacing out items in toolbars or sidebars (for example, separating the search bar from the darkmode toggle in the left sidebar toolbar)."
+description: "A flexible spacer component for Quartz layouts."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
 version: "1.0.2"
@@ -25,9 +25,9 @@ aliases:
 > npx quartz plugin add github:quartz-community/spacer
 > ```
 
-# @quartz-community/spacer
 
-A component plugin that renders a flexible spacer element that pushes adjacent components apart within a layout group. It uses CSS flex: 2 1 auto to fill available space, making it useful for spacing out items in toolbars or sidebars (for example, separating the search bar from the darkmode toggle in the left sidebar toolbar).
+
+A flexible spacer component for Quartz layouts.
 
 [View full documentation on GitHub](https://github.com/quartz-community/spacer)
 

@@ -1,6 +1,6 @@
 ---
 title: "Alias Redirects"
-description: "Generates HTML redirect pages for frontmatter aliases and case-preserving URLs, so old URLs redirect to the canonical page."
+description: "Alias redirects emitter plugin for Quartz."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
 version: "1.0.7"
@@ -25,9 +25,9 @@ aliases:
 > npx quartz plugin add github:quartz-community/alias-redirects
 > ```
 
-# @quartz-community/alias-redirects
 
-Generates HTML redirect pages for frontmatter aliases and case-preserving URLs, so old URLs redirect to the canonical page.
+
+Alias redirects emitter plugin for Quartz.
 
 [View full documentation on GitHub](https://github.com/quartz-community/alias-redirects)
 

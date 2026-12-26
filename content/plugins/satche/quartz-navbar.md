@@ -1,6 +1,6 @@
 ---
 title: "Navbar"
-description: "This Quartz v5 plugin provide options to add navigation links to your website. It also display a navbar on top of the page, that you can populate with other plugins."
+description: "A Quartz plugin to add navbar on top of the page"
 author: "satche"
 pluginAuthor: "satche"
 version: "0.2.2"
@@ -26,9 +26,9 @@ aliases:
 > npx quartz plugin add github:satche/quartz-navbar
 > ```
 
-# Quartz Navbar plugin
 
-This Quartz v5 plugin provide options to add navigation links to your website. It also display a navbar on top of the page, that you can populate with other plugins.
+
+A Quartz plugin to add navbar on top of the page
 
 [View full documentation on GitHub](https://github.com/satche/quartz-navbar)
 

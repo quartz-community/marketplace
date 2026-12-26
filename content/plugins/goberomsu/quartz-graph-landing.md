@@ -1,6 +1,6 @@
 ---
 title: "Graph Landing"
-description: "Full-viewport knowledge-graph constellation with luminous stars, degree-weighted hub attraction, and a slow automatic orbit. All configuration options are optional."
+description: "Full-viewport knowledge-graph constellation for the home page, with optional hero copy."
 author: "GoBeromsu"
 pluginAuthor: "GoBeromsu"
 version: "0.19.0"
@@ -25,9 +25,9 @@ aliases:
 > npx quartz plugin add github:GoBeromsu/quartz-graph-landing
 > ```
 
-# graph-landing
 
-Full-viewport knowledge-graph constellation with luminous stars, degree-weighted hub attraction, and a slow automatic orbit. All configuration options are optional.
+
+Full-viewport knowledge-graph constellation for the home page, with optional hero copy.
 
 [View full documentation on GitHub](https://github.com/GoBeromsu/quartz-graph-landing)
 

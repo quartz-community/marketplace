@@ -1,6 +1,6 @@
 ---
 title: "Quartz Filters"
-description: "Filter the Explorer by frontmatter, in plain words, and save the filters you use often."
+description: "Filter the Quartz Explorer by frontmatter with plain-words queries, and save filters as bookmarks."
 author: "speedypleath"
 pluginAuthor: "speedypleath"
 version: "0.4.0"
@@ -26,9 +26,9 @@ aliases:
 > npx quartz plugin add github:speedypleath/quartz-filters
 > ```
 
-# Quartz Filters
 
-Filter the Explorer by frontmatter, in plain words, and save the filters you use often.
+
+Filter the Quartz Explorer by frontmatter with plain-words queries, and save filters as bookmarks.
 
 [View full documentation on GitHub](https://github.com/speedypleath/quartz-filters)
 

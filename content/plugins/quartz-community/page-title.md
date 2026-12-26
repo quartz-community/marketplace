@@ -1,6 +1,6 @@
 ---
 title: "Page Title"
-description: "Renders the site-wide page title (the pageTitle field in quartz.config.yaml) as a link to the home page."
+description: "PageTitle component for Quartz - displays the site title with link to root"
 author: "quartz-community"
 pluginAuthor: "quartz-community"
 version: "1.0.2"
@@ -25,9 +25,9 @@ aliases:
 > npx quartz plugin add github:quartz-community/page-title
 > ```
 
-# @quartz-community/page-title
 
-Renders the site-wide page title (the pageTitle field in quartz.config.yaml) as a link to the home page.
+
+PageTitle component for Quartz - displays the site title with link to root
 
 [View full documentation on GitHub](https://github.com/quartz-community/page-title)
 
