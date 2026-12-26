@@ -8,7 +8,7 @@ category: "transformer"
 tags:
   - "status/community"
   - "plugin/transformer"
-stars: 0
+stars: 1
 official: false
 modified: "2026-11-14T15:20:05Z"
 repo: "https://github.com/SheathedBlade/spoiler-text"
@@ -40,6 +40,6 @@ Adds Discord-style spoiler text to Quartz. Wrap text in double pipes to hide it 
 | **Category** | transformer |
 | **License** | MIT |
 | **Quartz Version** | >=5.0.0 |
-| **Stars** | ⭐ 0 |
+| **Stars** | ⭐ 1 |
 | **Last Updated** | 2026-11-14 |
 | **Source** | [GitHub](https://github.com/SheathedBlade/spoiler-text) |

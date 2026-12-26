@@ -1,7 +1,7 @@
 {
   "$schema": "https://quartz-community.github.io/marketplace/static/plugins.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T05:14:56.345Z",
+  "generatedAt": "2026-12-26T12:41:32.119Z",
   "plugins": [
     {
       "name": "cloudflare-media",
@@ -3671,7 +3671,7 @@
       "requiresInstall": false,
       "source": "@quartz-community/obsidian-plugin-ttrpg-tools-maps",
       "repo": "https://github.com/quartz-community/obsidian-plugin-ttrpg-tools-maps",
-      "stars": 2,
+      "stars": 3,
       "license": "NOASSERTION",
       "official": true,
       "lastUpdated": "2026-12-19T01:33:26Z",
@@ -4909,7 +4909,7 @@
       "requiresInstall": false,
       "source": "github:SheathedBlade/spoiler-text",
       "repo": "https://github.com/SheathedBlade/spoiler-text",
-      "stars": 0,
+      "stars": 1,
       "license": "MIT",
       "official": false,
       "lastUpdated": "2026-11-14T15:20:05Z",
