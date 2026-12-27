@@ -1,6 +1,6 @@
 ---
 title: "Dark Mode"
-description: "Darkmode toggle component for Quartz - light/dark theme switcher"
+description: "Adds a dark mode toggle button that switches between light and dark themes."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
 version: "1.1.0"
@@ -25,9 +25,9 @@ aliases:
 > npx quartz plugin add github:quartz-community/darkmode
 > ```
 
+# @quartz-community/darkmode
 
-
-Darkmode toggle component for Quartz - light/dark theme switcher
+Adds a dark mode toggle button that switches between light and dark themes.
 
 [View full documentation on GitHub](https://github.com/quartz-community/darkmode)
 

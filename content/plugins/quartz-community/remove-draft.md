@@ -1,6 +1,6 @@
 ---
 title: "Remove Drafts"
-description: "Filter plugin that removes draft pages from Quartz builds"
+description: "Filters out pages with draft: true in their frontmatter."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
 version: "1.0.1"
@@ -24,9 +24,9 @@ aliases:
 > [!note] Built into Quartz
 > Since Quartz 5.1 this plugin is part of Quartz itself: configure it under `configuration.drafts` in `quartz.config.yaml` instead of installing it. An existing entry is applied automatically; `npx quartz plugin doctor --fix` moves it. See [built-in processing](https://quartz.jzhao.xyz/features/built-in-processing).
 
+# @quartz-community/remove-draft
 
-
-Filter plugin that removes draft pages from Quartz builds
+Filters out pages with draft: true in their frontmatter.
 
 [View full documentation on GitHub](https://github.com/quartz-community/remove-draft)
 

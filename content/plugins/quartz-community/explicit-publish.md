@@ -1,6 +1,6 @@
 ---
 title: "Explicit Publish"
-description: "Filter plugin that only publishes pages with explicit publish flag"
+description: "Only publishes pages that have publish: true in their frontmatter."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
 version: "1.2.0"
@@ -25,9 +25,9 @@ aliases:
 > npx quartz plugin add github:quartz-community/explicit-publish
 > ```
 
+# @quartz-community/explicit-publish
 
-
-Filter plugin that only publishes pages with explicit publish flag
+Only publishes pages that have publish: true in their frontmatter.
 
 [View full documentation on GitHub](https://github.com/quartz-community/explicit-publish)
 

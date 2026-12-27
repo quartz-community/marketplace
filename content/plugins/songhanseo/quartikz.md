@@ -1,6 +1,6 @@
 ---
 title: "Quartikz"
-description: "build time tikz render plugin for quartz 5"
+description: "Build-time TikZ renderer for Quartz 5"
 author: "SongHanseo"
 pluginAuthor: "SongHanseo"
 version: "0.1.2"
@@ -25,9 +25,9 @@ aliases:
 > npx quartz plugin add github:SongHanseo/quartikz
 > ```
 
+# Quartikz
 
-
-build time tikz render plugin for quartz 5
+Build-time TikZ renderer for Quartz 5
 
 [View full documentation on GitHub](https://github.com/SongHanseo/quartikz)
 

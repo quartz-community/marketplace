@@ -1,6 +1,6 @@
 ---
 title: "Unlisted Pages"
-description: "Bridges frontmatter.unlisted to file.data.unlisted so any page can opt out of discovery surfaces (contentIndex, RSS, sitemap, graph, explorer, search, backlinks, recent-notes, folder-page, tag-page) while remaining accessible by direct URL."
+description: "Zero-config transformer that bridges frontmatter.unlisted to file.data.unlisted so any page can opt out of discovery surfaces while remaining accessible by direct URL."
 author: "quartz-community"
 pluginAuthor: "quartz-community"
 version: "1.2.0"
@@ -25,9 +25,9 @@ aliases:
 > npx quartz plugin add github:quartz-community/unlisted-pages
 > ```
 
+# @quartz-community/unlisted-pages
 
-
-Bridges frontmatter.unlisted to file.data.unlisted so any page can opt out of discovery surfaces (contentIndex, RSS, sitemap, graph, explorer, search, backlinks, recent-notes, folder-page, tag-page) while remaining accessible by direct URL.
+Zero-config transformer that bridges frontmatter.unlisted to file.data.unlisted so any page can opt out of discovery surfaces while remaining accessible by direct URL.
 
 [View full documentation on GitHub](https://github.com/quartz-community/unlisted-pages)
 
